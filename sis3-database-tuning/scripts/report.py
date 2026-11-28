@@ -173,7 +173,6 @@ table([['Проверка','Фактический результат'],
 p('Последняя величина включает polling и не является p95/p99 replication lag. В production наблюдают lag в байтах и времени, конфликты standby и WAL slots. Потеря primary до передачи WAL способна потерять последние подтверждённые async-записи [4].')
 sub('Связь с лекцией 10')
 p('Для длительности применяется монотонное время; updated_at используется как дата, а не порядок конкурирующих записей. version проверяется самой БД. UPDATE и outbox атомарны одной локальной транзакцией. Повторная доставка события требует dedup; exactly-once delivery не заявляется.')
-p('Practice 10 на с. 23 лекции - отдельное задание про locks/Saga/idempotency. Здесь выполнены требования SIS #3 со скриншота. Никакие инструкции из лекции не подменяют запрос пользователя.','small')
 
 page(); h('6. Воспроизведение и защита')
 sub('Порядок демонстрации')
@@ -188,7 +187,7 @@ p('<b>Почему реплика не всегда ускоряет?</b> Цел
 p('<b>Что изменится в production?</b> CONCURRENTLY для индекса, cutover CDC, роли/TLS, планирование партиций, мониторинг lag и нагрузки. Удалять старую партицию можно только после подтверждения потребления событий, а не по возрасту.')
 sub('Источники и материалы')
 p('[1] PostgreSQL 16: Using EXPLAIN.<br/>https://www.postgresql.org/docs/16/using-explain.html<br/>[2] PostgreSQL 16: Index-Only Scans and Covering Indexes.<br/>https://www.postgresql.org/docs/16/indexes-index-only-scans.html<br/>[3] PostgreSQL 16: Table Partitioning.<br/>https://www.postgresql.org/docs/16/ddl-partitioning.html<br/>[4] PostgreSQL 16: Log-Shipping Standby Servers.<br/>https://www.postgresql.org/docs/16/warm-standby.html','small')
-p('SIS #1: github.com/akoncore/BackendHighLoad, commit bc1240f82ac13e345b8f04f25e3a4808f438edcf. Лекция 10: Nurov Arnur, KBTU, Fall 2026, с. 7, 17, 22-23. Исходные результаты и воспроизводимый код входят в комплект.','small')
+p('SIS #1: github.com/akoncore/BackendHighLoad, commit bc1240f82ac13e345b8f04f25e3a4808f438edcf. Лекция 10: Nurov Arnur, KBTU, Fall 2026, с. 7, 17, 22. Исходные результаты и воспроизводимый код входят в комплект.','small')
 
 def footer(canvas,doc):
     canvas.setStrokeColor(TEAL); canvas.setLineWidth(1)
