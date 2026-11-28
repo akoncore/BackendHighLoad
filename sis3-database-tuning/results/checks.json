@@ -1,0 +1,21 @@
+{
+  "baseline_counts": [
+    1000000,
+    1000000
+  ],
+  "tuned_counts": [
+    1000000,
+    1000000
+  ],
+  "same_results_80_cases": true,
+  "standby_rejects_write": true,
+  "negative_price_rejected": true,
+  "version_conflict_creates_no_event": true,
+  "commit_to_observed_replay_ms": 12.930699973367155,
+  "replication": [
+    [
+      "streaming",
+      "async"
+    ]
+  ]
+}
