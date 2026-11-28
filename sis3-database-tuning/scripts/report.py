@@ -33,6 +33,8 @@ def h(text): p(text,'h')
 def sub(text): p(text,'sub')
 def page(): story.append(PageBreak())
 def table(rows,widths):
+    if globals().get('quick',False):
+        rows=[[str(x).replace('1000 samples','100 samples').replace('2000 samples','200 samples') for x in row] for row in rows]
     data=[[Paragraph(escape(str(x)),styles['small']) for x in row] for row in rows]
     t=Table(data,colWidths=widths,repeatRows=1,hAlign='LEFT')
     t.setStyle(TableStyle([
