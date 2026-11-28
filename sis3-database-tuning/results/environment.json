@@ -1,0 +1,49 @@
+{
+  "postgres": "PostgreSQL 16.2, compiled by Visual C++ build 1937, 64-bit",
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "cpu_count": 12,
+  "products_per_schema": 1000000,
+  "outbox_per_schema": 1000000,
+  "source_commit": "bc1240f82ac13e345b8f04f25e3a4808f438edcf",
+  "date": "2026-11-28",
+  "primary_port": 55433,
+  "replica_port": 55434,
+  "settings": [
+    [
+      "fsync",
+      "on",
+      null
+    ],
+    [
+      "full_page_writes",
+      "on",
+      null
+    ],
+    [
+      "max_connections",
+      "80",
+      null
+    ],
+    [
+      "max_parallel_workers_per_gather",
+      "2",
+      null
+    ],
+    [
+      "shared_buffers",
+      "16384",
+      "8kB"
+    ],
+    [
+      "synchronous_commit",
+      "on",
+      null
+    ],
+    [
+      "work_mem",
+      "4096",
+      "kB"
+    ]
+  ]
+}
