@@ -1,0 +1,54 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: load-results
+  namespace: sis4
+spec:
+  accessModes:
+  - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: catalog-load
+  namespace: sis4
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: k6
+        image: grafana/k6:0.55.0
+        args:
+        - run
+        - --out
+        - json=/results/raw.json
+        - /scripts/catalog.js
+        env:
+        - name: BASE_URL
+          value: http://catalog:8080
+        volumeMounts:
+        - name: script
+          mountPath: /scripts
+        - name: results
+          mountPath: /results
+        resources:
+          requests:
+            cpu: 500m
+            memory: 256Mi
+          limits:
+            cpu: '2'
+            memory: 1Gi
+      securityContext:
+        fsGroup: 12345
+      volumes:
+      - name: script
+        configMap:
+          name: catalog-load
+      - name: results
+        persistentVolumeClaim:
+          claimName: load-results

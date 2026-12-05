@@ -1,0 +1,7 @@
+{
+  "update_evicts": true,
+  "redis_outage_20_reads_seconds": 1.237203699987731,
+  "redis_outage_fallback": true,
+  "readiness_without_redis": true,
+  "pending_events_with_publisher_disabled": 202
+}

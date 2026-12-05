@@ -1,0 +1,15 @@
+{
+  "measured_at_utc": "2026-12-05T07:49:35.379466+00:00",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "cpu_count": 12,
+  "python": "3.12.1",
+  "postgres": "PostgreSQL 16.2, compiled by Visual C++ build 1937, 64-bit",
+  "java": "C:\\Program Files\\Java\\jdk-22\\bin\\java.exe",
+  "requests_per_run": 3000,
+  "clients": 32,
+  "working_set_products": 100,
+  "total_products": 200,
+  "events_enabled": false,
+  "kubernetes": false,
+  "workload": "80% card, 20% list; 500 warmup; 3 repeats; closed-loop; client queue excluded from per-request latency"
+}

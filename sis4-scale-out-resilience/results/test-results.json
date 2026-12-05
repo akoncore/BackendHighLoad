@@ -1,0 +1,64 @@
+{
+  "suites": [
+    {
+      "name": "com.akon.catalog.AdmissionTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.128"
+    },
+    {
+      "name": "com.akon.catalog.CacheTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "9.125"
+    },
+    {
+      "name": "com.akon.catalog.CatalogIntegrationTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "24.782"
+    },
+    {
+      "name": "com.akon.catalog.KafkaDeliveryTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "13.673"
+    },
+    {
+      "name": "com.akon.catalog.PublisherFailureTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.93"
+    },
+    {
+      "name": "com.akon.catalog.ReliabilityTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.417"
+    },
+    {
+      "name": "com.akon.catalog.ScaleOutTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.28"
+    }
+  ],
+  "total_tests": 19,
+  "failures": 0,
+  "errors": 0,
+  "note": "Full package run: 17 tests. Additional targeted run: AdmissionTest and PublisherFailureTest (2 tests)."
+}
